@@ -1,6 +1,6 @@
 name: sftpgo
 base: core26
-version: '2.7.6'
+version: '2.8.0'
 title: SFTPGo
 icon: snap/gui/sftpgo.png
 summary: File transfer server for SFTP, HTTP/S, FTP/S and WebDAV
